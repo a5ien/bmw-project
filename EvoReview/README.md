@@ -17,7 +17,7 @@ Select **Preview example** to check the synthetic sample. Expect different VINs,
 
 Paste the text of one HU_NBT2 report or open a UTF-8 `.txt` or `.log` up to 512 KiB. Enter the target VIN locally if you want a comparison. Save the masked summary privately and review it before sharing.
 
-- Recognized fields include a labeled VIN, a literal `NBTevo_…` string, fault code `B7F87A` and an `FSCStatus` line under CarPlay AppID 323 (0x143).
+- Recognized fields include a labeled VIN, a literal `NBTevo_…` string, fault code `B7F87A` and an `FSCStatus` line under AppID 323 (0x143). The prototype assumes this denotes CarPlay. [Verify the mapping](../docs/used-evo-service-research.md#vehicle-identity-and-feature-authorization) against the actual head unit.
 - A fault mention may be historical. A matching VIN does not prove protection status. The part number in the summary comes from the project notes.
 - Missing data stays unknown. Conflicting records require a fresh, single-unit export. Native binary NCD files and scans from multiple modules are outside the parser's scope.
 - The summary omits the original log and shows only the last four characters of each VIN. Keep real scan data outside version control.
