@@ -2,7 +2,7 @@
 
 [Start here](../README.md) · [Vehicle and donor](retrofit.md) · [Observation template](../observations/TEMPLATE.md)
 
-Updated December 16, 2026. Checked items are owner-confirmed milestones, including receipt of information. All unchecked items are **pending verification**. Mark an item complete only with an observation or a dated owner update. Keep identifying evidence private.
+Updated December 20, 2026. Checked items are owner-confirmed milestones or observed local checks. All unchecked items are **pending verification**. Mark an item complete only with an observation or a dated owner update. Keep identifying evidence private.
 
 ## Completed preparation
 
@@ -10,7 +10,9 @@ Updated December 16, 2026. Checked items are owner-confirmed milestones, includi
 - [x] Identified the original screen catalog number and reviewed APIX options.
 - [x] Purchased the converter cable. ENET and Wi-Fi cables are on hand.
 - [x] Contacted Up North Coding and Armen Hovh. Received Armen's $85 quote and private software references.
-- [x] Confirmed the upstream association of 007_051_002 with Y24073J. No archive content has been verified.
+- [x] Confirmed the upstream association of 007_051_002 with Y24073J. The donor's installed version remains unknown.
+- [x] Located all five [archives and extracted folders](software-dependencies.md#archive-inventory), including the 18-03 fallback. Verified the Lite archive checksum against the recorded metadata.
+- [x] Confirmed E-Sys 24.04.00 is installed and two F020 projects are listed. Built [EVO Backup](../EvoReview/Backup/README.md) and ran its offline tests.
 
 ## Before committing to the session
 

@@ -1,5 +1,7 @@
 # EVO Review for Windows
 
+For the separate Windows utility that reads the original car through installed E-Sys, see [EVO Backup](Backup/README.md).
+
 Offline Windows Forms prototype for the F82 retrofit. It reads a single head-unit text report and compares its reported VIN with an optional 17-character target. All processing stays on the computer. It has no vehicle connection, programming or activation functions.
 
 ## Build and try it

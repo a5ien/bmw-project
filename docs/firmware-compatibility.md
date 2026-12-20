@@ -29,6 +29,8 @@ A [2016 F06 640i report](https://github.com/st1ng/nbtevo-carplay-advanced/issues
 
 ## Four CarPlay checks
 
+For the remote service, request **native BMW wireless Apple CarPlay activation** and ask whether the US$85 quote covers it and fullscreen configuration. BMW option `6CP` and the proposed [FSC application mapping](used-evo-service-research.md#vehicle-identity-and-feature-authorization) `0143` refer to different identifiers. Verify the mapping and accepted status on this unit. Feature Installer is among the supplied tools. Its role in this session remains unconfirmed.
+
 - **Pending verification.** Native activation requires a valid entitlement. The original M4 lacked CarPlay. Check [BMW 6CP eligibility](https://www.bmwusa.com/content/dam/bmw/marketUS/common/connected-drive/pdf/ServiceAvailabilityMatrix.pdf#page=7) separately from the donor's status. The owner has declined the quoted £450 route.
 - **Confirmed by manufacturer documentation.** [BimmerCode's fullscreen option](https://bimmercode.app/vehicles/f32/) changes presentation on supported builds. Software ownership and coding tools supply no license.
 - **Confirmed by physical inspection.** The burgundy WLAN port and Wi-Fi cable are present. Verify the antenna element, install a compatible one if missing and test wireless reconnection.

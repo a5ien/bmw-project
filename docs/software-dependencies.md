@@ -2,7 +2,7 @@
 
 [Specialist scope](used-evo-service-research.md) · [Installation checklist](installation-checklist.md)
 
-**Reported by installer.** The proposed Windows session uses the dependencies below. **Pending verification.** The owner recorded file metadata only. No archive contents, provenance, signatures, licenses, safety or local installation are established. This inventory is documentation only. Keep private download references, files and access details outside Git.
+**Local observation, December 20, 2026.** The five archives below match the recorded byte counts. All five extraction folders contain files. E-Sys 24.04.00 is installed and the configured PSdZData Lite directory contains both F020 projects listed in the [research index](f82-resources.md). Live vehicle communication, software authenticity, licenses and suitability for programming still require verification. Keep private download references, files and access details outside Git.
 
 ## Archive inventory
 
@@ -15,7 +15,7 @@
 | `v.4.62.32_PSdZData_Lite.7z` | 1,471,891,125 | E-Sys coding data. Treat full ECU firmware payloads as unavailable until verified. |
 | **Total** | **13,693,569,613** | **13.69 GB compressed**. Allow additional space for extraction, tool workspace and private backups. Check free storage on the actual session laptop. |
 
-Owner-recorded Drive SHA-256 for the **Lite archive only** is `38998f3a06eb70cb85e2ae9042837a4a73776e9603c43fbc15b624aec49ad949`. A matching local digest would indicate consistency with that metadata. Publisher authenticity and software safety require separate checks.
+The local SHA-256 of the **Lite archive only** matched the owner-recorded digest `38998f3a06eb70cb85e2ae9042837a4a73776e9603c43fbc15b624aec49ad949`. Publisher authenticity and software safety require separate checks.
 
 **Unverified hypothesis.** Lite usually omits the complete flash payloads. The two EVO archives may be supplied to cover that gap. Confirm dependencies and precise versions before scheduling. The previous `PSdzData 4.61.20 Full.7z` was deleted. Its earlier emulator research is preserved on the [apps page](apps.md#first-emulator-contribution).
 

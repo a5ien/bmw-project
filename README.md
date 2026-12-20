@@ -1,6 +1,8 @@
 # 2016 BMW M4 F82 · NBT EVO retrofit
 
-**December 16, 2026 · Donor received, installation pending.** The US Harman `65126841693` is HW 3.2, dated `28/16`. It has never been connected to this M4. The converter is purchased and the ENET and Wi-Fi cables are on hand. Armen Hovh's **US$85 quote is pending**. No confirmed payment, remote session or firmware flash.
+**December 20, 2026 · Donor received, installation pending.** The US Harman `65126841693` is HW 3.2, dated `28/16`. It has never been connected to this M4. The converter is purchased and the ENET and Wi-Fi cables are on hand. Armen Hovh's **US$85 quote is pending**. No confirmed payment, remote session or firmware flash.
+
+Start with the [project handoff and software roadmap](PROJECT_STATE.md). E-Sys is installed and EVO Backup has passed offline tests. The first vehicle read is pending.
 
 The goal is native BMW ID6, wireless fullscreen Apple CarPlay and North American navigation while retaining the controller, HUD, audio, cameras, parking functions and ATM/GPS. The preference is a 4 GB donor for future [iDriveDeck](https://github.com/inotbarnacle/iDriveDeck) dashboards, custom apps and possible HUD integration. Actual donor RAM, interface, installed firmware and authorizations remain unverified. Flashing the original ID4 or adding an MMI box is outside the preferred plan.
 
@@ -14,6 +16,8 @@ The goal is native BMW ID6, wireless fullscreen Apple CarPlay and North American
 
 | Page | Use it for |
 | --- | --- |
+| [EVO Backup for Windows](EvoReview/Backup/README.md) | Save a private pre-swap FA, SVT and coding snapshot using installed E-Sys. Offline tests passed. First vehicle read pending. |
+| [F82 research index](docs/f82-resources.md) | F-series tools, NBT EVO apps, S55 logs, hardware references and compatibility limits |
 | [Car, hardware and plan](docs/retrofit.md) | Physical label, parts on hand, bench alternative, battery and power |
 | [Display compatibility](docs/display.md) | APIX1 vs APIX2, measured versus reported voltage, converter and replacement screens |
 | [Firmware compatibility](docs/firmware-compatibility.md) | Y vs 18-03, fallback criteria and CarPlay requirements |
@@ -32,6 +36,7 @@ The goal is native BMW ID6, wireless fullscreen Apple CarPlay and North American
 | Dec 16, 2026 | Owner's label recheck supersedes the earlier week 38 estimate. HW 3.2 and week 28 are confirmed. The reported donor car and RAM remain open. |
 | Dec 16, 2026 | Try to retain the factory screen subject to power and video checks. Buying a converter does not establish that it is necessary. OEM APIX2 is the preferred display fallback. |
 | Dec 16, 2026 | Evaluate the installed build first. Y is the installer's preference, 18-03 a possible fallback. N18032I remains an app reference. No mandatory build or safe downgrade has been established. |
+| Dec 20, 2026 | Use the installed E-Sys read commands for a private coding baseline. Independently check coverage on the original ID4 before relying on the first snapshot. |
 
 ## Evidence and handoff
 
@@ -49,7 +54,7 @@ For a new session, read this page and the checklist, then review dated [observat
 
 ## Working together
 
-Branch from the latest merged `main`. While the initial handoff is open, branch from `retrofit/f82-evo-review` instead. Open a pull request for review. Example after the handoff merges:
+Branch from the latest merged `main` and open a pull request for review. A typical observation follows this workflow.
 
 ```sh
 git switch main

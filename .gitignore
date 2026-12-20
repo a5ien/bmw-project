@@ -79,6 +79,12 @@ obj/
 *.btld
 *.tal
 *.svt
+*.fwl
+*.ist
+*.sol
+**/Original_ID4/
+**/Donor_ID6/
+**/SHA256.txt
 *.fa
 *.vin
 *.hex
