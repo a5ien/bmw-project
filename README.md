@@ -1,6 +1,6 @@
 # 2016 BMW M4 F82 · NBT EVO retrofit
 
-**December 20, 2026 · Donor received, installation pending.** The US Harman `65126841693` is HW 3.2, dated `28/16`. It has never been connected to this M4. The converter is purchased and the ENET and Wi-Fi cables are on hand. Armen Hovh's **US$85 quote is pending**. No confirmed payment, remote session or firmware flash.
+**December 20, 2026 · Donor received, installation pending.** The US Harman `65126841693` is HW 3.2, dated `28/16`. It has never been connected to this M4. The converter is purchased and the ENET and Wi-Fi cables are on hand. 
 
 Start with the [project handoff and software roadmap](PROJECT_STATE.md). E-Sys is installed and EVO Backup has passed offline tests. The first vehicle read is pending.
 
